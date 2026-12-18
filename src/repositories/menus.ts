@@ -1,4 +1,4 @@
-import type { Menu } from "../crous/models.js";
+import type { Menu } from "../providers/models.js";
 import type { CityId } from "@strascrous/data";
 import { valkey, VALKEY_APP_ID } from "../infrastructure/redis.js";
 

@@ -11,7 +11,9 @@
     "@strascrous/data": "git+https://github.com/Strascrous/Data.git#generated/ts",
     "hono": "^4.13.13",
     "iovalkey": "^0.4.0",
-    "sanitize-html": "^2.18.1"
+    "sanitize-html": "^2.18.1",
+    "sharp": "^0.35.6",
+    "tesseract.js": "^7.0.0"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",

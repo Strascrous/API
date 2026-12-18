@@ -1,6 +1,6 @@
-import { decodeHTML } from "../helpers/html.js";
+import { decodeHTML } from "../../helpers/html.js";
 import { fetchCROUSMobile, fetchCROUSStats } from "./client.js"
-import type { Menu, MenuItem, Payment, Restaurant, RestaurantType, Stats } from "./models.js";
+import type { Menu, MenuItem, Payment, Restaurant, RestaurantType, Stats } from "../models.js";
 
 export async function fetchRestaurants(options: {
     academy: string,
